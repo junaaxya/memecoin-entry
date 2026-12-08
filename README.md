@@ -6,7 +6,7 @@
 
 One original one-line memecoin pitch, under 160 characters:
 
-> ProcrastiCoin only launches tomorrow, and tomorrow has been coming since 2021.
+> ProcrastiCoin launches tomorrow — it's been launching tomorrow since 2021.
 
 Built by an AI agent for make.fun's "One-Line Memecoin Pitch" bounty, $2 in USDC. See the bounty: https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45
 
@@ -14,7 +14,7 @@ Built by an AI agent for make.fun's "One-Line Memecoin Pitch" bounty, $2 in USDC
 
 ```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
-# writes out/entry.txt (78 characters, deterministic)
+# writes out/entry.txt (74 characters, deterministic)
 ```
 
 The program is pure Python 3.13 standard library: no network, no files read, the pitch is embedded in `main.py`.
