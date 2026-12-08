@@ -8,7 +8,7 @@ in this program and the output is byte-for-byte identical on every run.
 
 import os
 
-PITCH = "Gaslight is a gas-fee coin that insists the fees were always that high and you simply misremembered."
+PITCH = "ProcrastiCoin only launches tomorrow, and it has been launching tomorrow since 2021."
 
 
 def main() -> None:
